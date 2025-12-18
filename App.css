@@ -1,0 +1,127 @@
+/* App background */
+.app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main container */
+.container {
+  width: 100%;
+  max-width: 520px;
+  background: #000000; /* Black container */
+  padding: 30px;
+  border-radius: 12px;
+
+  /* Black border */
+  border: 3px solid #000000;
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* Title */
+.container h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #ffffff; /* White text */
+  font-weight: 600;
+}
+
+/* Todo input */
+.todo-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.todo-input input {
+  flex: 1;
+  padding: 12px 14px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 2px solid #2a5298;
+}
+
+.todo-input button {
+  padding: 12px 18px;
+  background: #2a5298; /* Blue button */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Todo list */
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 8px;
+  background: #111111;
+  border: 1px solid #2a5298;
+}
+
+.todo-text {
+  flex: 1;
+  font-size: 16px;
+  color: #ffffff;
+}
+
+/* Completed todo */
+.todo-item.completed {
+  background: #162447;
+}
+
+.todo-item.completed .todo-text {
+  text-decoration: line-through;
+  color: #bbbbbb;
+}
+
+/* Complete button */
+.complete-btn {
+  padding: 6px 12px;
+  background: #28a745; /* Green */
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.complete-btn:hover {
+  background: #218838;
+}
+
+.complete-btn.completed-btn {
+  background: #6c757d; /* Gray for completed */
+  cursor: default;
+}
+
+.complete-btn.completed-btn:hover {
+  background: #6c757d;
+}
+
+/* Delete button (BLUE like background) */
+.delete-btn {
+  padding: 6px 12px;
+  background: #1e3c72; /* Blue */
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #2a5298;
+}
+
+/* Empty text */
+.no-todos {
+  text-align: center;
+  color: #cccccc;
+  font-style: italic;
+}
